@@ -23,7 +23,8 @@ Running ClonalFrameML produces several output files, each of which starts with t
 This file contains the sequence reconstructed by maximum likelihood for all internal nodes of the phylogeny, as well as for all missing data in the input sequences. It is an alignment with a sequence for each leaf and each internal node of the phylogeny. In this alignment there is one position for each unique pattern of the sequences in the input file. The mapping between positions in the input file and in the `ML_sequence.fasta` output file is given in the `position_cross_reference.txt` output file (see below).
 
 ## position\_cross\_reference.txt ##
-A vector of comma-separated values indicating for each location in the input sequence file the corresponding position in the sequences in the output `ML_sequence.fasta` file.
+A vector of comma-separated values indicating for each location in the input sequence file the corresponding position in the sequences in the output `ML_sequence.fasta` file. The values in the `position_cross_reference.txt` file correspond to positions along the `ML_Sequence.fasta` file. For example, to find out what was reconstructed at the 10th position in the input file, one needs to first look in the `position_cross_reference.txt` at the tenth value, and if this is equal to 5 for example, then one needs to look at the fifth position in the `ML_sequence.fasta` file.
+
 
 ## em.txt ##
 
